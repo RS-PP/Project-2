@@ -36,7 +36,7 @@ Student-Management-API/
 │── .gitignore
 ```
 
-# ▶️ How to Run
+# How to Run
 
 1. Clone or download the repository.
 2. Open the project folder in VS Code.
@@ -64,7 +64,7 @@ npm run dev
 http://localhost:3000/students
 ```
 
-# 📌 API Endpoints
+#  API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -74,8 +74,8 @@ http://localhost:3000/students
 | PUT | `/students/:id` | Update student details |
 | DELETE | `/students/:id` | Delete a student |
 
-## 👨‍💻 Developed By
+# Developed By
 
-**R. Surya Pradha**
+**Surya Pradha.R**
 
 Backend Internship Project - DecodeLabs (2026)
